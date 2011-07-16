@@ -1,69 +1,131 @@
-### jStat()
+### jStat( [array][start, stop, count[, func]] )
 
-### .sum()
+Create a new jStat object from either an existing array, or pass in values to generate a sequence.
 
-### .min()
+### .rows()
 
-### .max()
+Returns the number of rows in the jStat object
 
-### .mean()
+### .cols()
 
-### .median()
+Returns the number of columns in the jStat object
 
-### .mode()
+### .dimensions()
 
-### .range()
+Returns and object with the dimensions of the jStat object
 
-### .variance()
+### .row( index )
 
-### .stdev()
+Returns a specified row as a vector
 
-### .meandev()
+### .col( index )
 
-### .meddev()
+Returns the specified column as a vector
 
-### .quartiles()
+### .diag()
 
-### .transpose()
+Returns the diagonal of the matrix
 
-### .clear()
+### .antidiag()
 
-### .norm()
+Returns the anti-diagonal of the matrix
 
-### .symmetric()
+### .map( func )
 
-### .add()
+Map a function to a matrix or vector
 
-### .divide()
+### .alter( func )
 
-### .multiply()
+Destructively alter an object
 
-### .subtract()
+### .sum( [callback] )
 
-### .dot()
+### .min( [callback] )
 
-### .pow()
+### .max( [callback] )
 
-### .abs()
+### .mean( [callback] )
 
-### .angle()
+### .median( [callback] )
 
-### .map()
+### .mode( [callback] )
 
-### .alter()
+### .range( [callback] )
 
-### .create()
+### .variance( [callback] )
 
-### .zeros()
+### .stdev( [callback] )
 
-### .ones()
+### .meandev( [callback] )
 
-### .rand()
+### .meddev( [callback] )
 
-### .identity()
+### .quartiles( [callback] )
 
-### .seq()
+### jStat.transpose( arr )
 
-### .covariance()
+### jStat.map( arr, func, toAlter )
 
-### .corrcoeff()
+### jStat.alter( arr, func )
+
+### jStat.create( rows, cols, func )
+
+### jStat.zeros( rows, cols )
+
+### jStat.ones( rows, cols )
+
+### jStat.rand( rows, cols )
+
+### jStat.identity( rows, cols )
+
+### jStat.seq( min, max, length, func )
+
+### jStat.add( arr, arg )
+
+### jStat.divide( arr, arg )
+
+### jStat.multiply( arr, arg )
+
+### jStat.subtract( arr, arg )
+
+### jStat.dot( arr, arg )
+
+### jStat.pow( arr, arg )
+
+### jStat.abs( arr )
+
+### jStat.clear( arr )
+
+### jStat.norm( arr )
+
+### jStat.angle( arr, arg )
+
+### jStat.symmetric( arr )
+
+### jStat.sum( arr )
+
+### jStat.min( arr )
+
+### jStat.max( arr )
+
+### jStat.mean( arr )
+
+### jStat.median( arr )
+
+### jStat.mode( arr )
+
+### jStat.range( arr )
+
+### jStat.variance( arr )
+
+### jStat.stdev( arr )
+
+### jStat.meandev( arr )
+
+### jStat.meddev( arr )
+
+### jStat.quartiles( arr )
+
+### jStat.covariance( arr1, arr2 )
+
+### jStat.corrcoeff( arr1, arr2 )
