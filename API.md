@@ -1,1 +1,1 @@
-This page references to the other child API pages.
+[[Core Functionality]]: All functionality that comes in core.js
