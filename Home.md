@@ -32,3 +32,6 @@ Now say we want to do several operations on the vector (e.g. sum, min, max, and 
 
 This method sets each calculation to be executed in an asynchronous queue. Very useful method of preventing blocking when working with large data sets.
 
+## API
+
+View the [[API]] page for links to the remaining documentation.
