@@ -1,1 +1,0 @@
-Here are all the distributions that are currently available in jStat.
