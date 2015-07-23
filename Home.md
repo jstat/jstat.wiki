@@ -7,5 +7,3 @@ Join us on `irc.freenode.net` on the channel `#jstat`. We're in there as often a
 ## Mailing List
 
 Use our [mailing list](http://groups.google.com/group/jstat-discuss/) to help us direct the future of jStat.
-
-_this is just a test_
